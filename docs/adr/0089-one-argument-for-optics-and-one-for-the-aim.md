@@ -1,6 +1,6 @@
 # 0089. One argument for optics and one for the aim
 
-- Status: Accepted
+- Status: Superseded by 0103
 - Date: 2026-12-14
 - Implemented: Yes
 - Commits: [508b52e](https://github.com/vanessadp17/syren/commit/508b52e5a02bab216b01524c77c141435a4944b3), [00312e8](https://github.com/vanessadp17/syren/commit/00312e8e034662b07a2df0a5b49c0b2bab36b235)

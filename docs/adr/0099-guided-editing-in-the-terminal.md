@@ -1,6 +1,6 @@
 # 0099. Guided editing in the terminal
 
-- Status: Partly accepted
+- Status: Superseded by 0115
 - Date: 2026-12-14
 - Implemented: No
 - Commits: none
